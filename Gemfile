@@ -6,16 +6,22 @@
 
 source "https://rubygems.org"
 
-ruby "3.2.2"
+ruby "3.2.2" # ruby 3.2.3 does NOT run on heroku-18!
 
-gem "mechanize", "~> 2.14.0"
-gem "nokogiri", "~> 1.17.2"
+gem "httparty"
+gem "mechanize", "~> 2.14"
+gem "nokogiri", "~> 1.17.2" # nokogiri 1.18 does NOT run on heroku-18!
+gem "scraper_utils", "0.16.0"
 gem "scraperwiki", git: "https://github.com/openaustralia/scraperwiki-ruby.git", branch: "morph_defaults"
-gem "sqlite3", "~> 2.2.0"
+gem "sqlite3", "~> 2.2.0" # sqlite3 2.3.0 does NOT run on heroku-18!
 
-# Development and Test
-gem "rubocop"
-# gem "rake", "~> 12.3"
-# gem "rspec", "~> 3.0"
-# gem "simplecov", "~> 0.18.0"
-# gem "simplecov-console"
+group :development do
+  gem "rake", "~> 12.3"
+  gem "rspec", "~> 3.0"
+  gem "rubocop"
+  gem "simplecov", "~> 0.18.0"
+  gem "simplecov-console"
+  gem "timecop"
+  gem "vcr"
+  gem "webmock", "~> 3.19.0"
+end

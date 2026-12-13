@@ -1,0 +1,112 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://example.com/
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip,deflate,identity
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Mechanize/2.14.3 Ruby/3.2.2p53 (http://github.com/sparklemotion/mechanize/)
+      Accept-Language:
+      - en-us,en;q=0.5
+      Host:
+      - example.com
+      Connection:
+      - keep-alive
+      Keep-Alive:
+      - '300'
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 00:45:35 GMT
+      Content-Type:
+      - text/html; charset=utf-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Server:
+      - cloudflare
+      Last-Modified:
+      - Sat, 12 Dec 2026 13:58:34 GMT
+      Allow:
+      - GET, HEAD
+      Age:
+      - '9460'
+      Cf-Cache-Status:
+      - HIT
+      Content-Encoding:
+      - gzip
+      Cf-Ray:
+      - a690f266e877e6ab-MEL
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: ASCII-8BIT
+      string: !binary |-
+        H4sIAAAAAAAA/y2STY7bMAyF9z0FO7NpgThGDHRQ2LJW7Q16AY7ExGwkyhDp/GAwdy9sdyEB+kDxPT7JfY0l2HMmmCwn79YdEsplJPFuIozeZTKEMGFVsnGxc/PTu8RyhUpp5FAEpkrnMaJhf/hfLphpvDHd51INQhEjsfHlztGmMdKNAzXb4cDCxpgaDZhoPL14Z2yJ/O8H5jkR/CoZWVy7U6f2TORXmx+hpFIbDRNl6hNfJoOI9Tq8Y7healkk7rRZ6bdXIjq8dl33/fO9xOfHuYj1p7f50Z6Ob6BPNcrNwgdF0Uap8nnI+NhN9t0b5SFjvbD0uFgZZoyR5dJ3P24TdJTXNRg9rMHEF+kDiVH9dO3u17V7lKuyd7P/M7FC3CYDVjiXCosSsEAsYckkhsZFgPYQFO5sU1kMhGjVhZlqZlUucoStGStIMUBQqmu6A+CtcFzf6LleKAJsm5CR2kpQIuQibKVuHZc6FyU9unb2TkPl2UBrGFs9/lXv2h151+5DtNuH+fIPouREfkECAAA=
+  recorded_at: Sat, 12 Dec 2026 13:00:00 GMT
+- request:
+    method: get
+    uri: https://example.net/
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 00:45:35 GMT
+      Content-Type:
+      - text/html; charset=utf-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Server:
+      - cloudflare
+      Last-Modified:
+      - Sat, 12 Dec 2026 13:58:34 GMT
+      Allow:
+      - GET, HEAD
+      Age:
+      - '6731'
+      Cache-Control:
+      - max-age=14400
+      Cf-Cache-Status:
+      - HIT
+      Cf-Ray:
+      - a690f2672c439878-MEL
+      Alt-Svc:
+      - h3=":443"; ma=86400
+    body:
+      encoding: ASCII-8BIT
+      string: '<!doctype html><html lang=en><head><meta charset=utf-8><link rel=icon
+        href=data:,><meta name=viewport content="width=device-width,initial-scale=1"><title>Example
+        Domain</title><style>html{color-scheme:light dark;background:light-dark(#eee,#222)}body{font:16px/1.6
+        system-ui,sans-serif;max-width:26em;margin:auto;padding:25vh 2em 2em;text-align:center}</style></head><body><p>This
+        domain is for use in documentation examples without needing permission. This
+        is not a service; avoid relying on it for testing and monitoring purposes.</p><script
+        src=/s.js></script></body></html>
+
+        '
+  recorded_at: Sat, 12 Dec 2026 13:00:00 GMT
+recorded_with: VCR 6.4.1
